@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "801efdda-7b89-4bac-adf1-23beba64c842",
+  "status": "current",
+  "command": "deliver",
+  "type": "architecture",
+  "input": "C:\\Users\\jesus\\Documents\\Proyectos\\DesarrolloMovil\\Practicas_DMI_220772\\.archify\\architecture-cinemapedia\\candidate.json",
+  "output": "C:\\Users\\jesus\\Documents\\Proyectos\\DesarrolloMovil\\Practicas_DMI_220772\\Practica06\\Docs\\Architecture\\cinemapedia_architecture.html",
+  "specification": {
+    "sha256": "08e4d2f548a896c3f50a3459da337ef28fb0a63b6971341f474969c6246c38df",
+    "bytes": 5302
+  },
+  "artifact": {
+    "sha256": "8f6612585a34194c50999826193e1879a250dcf2bb20b48cdfd82e76ce495679",
+    "bytes": 951155
+  }
+}
