@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Arquitectura de Cinemapedia (Práctica 06 · 220772)",
+    "subtitle": "Flutter · Clean Architecture · Riverpod · GoRouter · TMDB + Doblajes",
+    "locale": "es",
+    "visual_preset": "signal-flow",
+    "output": "Practica06/Docs/Architecture/cinemapedia_architecture.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "mode": "auto",
+      "entries": {
+        "frontend": { "label": "Presentación / Flutter UI" },
+        "backend": { "label": "Dominio / Datos" },
+        "database": { "label": "Persistencia Local" },
+        "cloud": { "label": "APIs Externas" },
+        "external": { "label": "Usuario / Reproductor" }
+      }
+    },
+    "views": [
+      {
+        "id": "flujo-ui",
+        "label": "Flujo UI y Estado",
+        "focus": ["user", "router", "views", "providers", "storage"],
+        "note": "Splash, navegación GoRouter, vistas reactivas Riverpod y persistencia local."
+      },
+      {
+        "id": "datos-apis",
+        "label": "TMDB y Doblajes",
+        "focus": ["providers", "domain", "tmdb", "dubbing", "youtube"],
+        "note": "Películas/Series, respaldo en inglés, clasificación por país, tráileres y doblajes."
+      }
+    ]
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "user",
+      "type": "external",
+      "label": "Usuario",
+      "sublabel": "Android / Web · 220772",
+      "icon": "person"
+    },
+    {
+      "id": "router",
+      "type": "frontend",
+      "label": "Splash + GoRouter",
+      "sublabel": "/splash → /home/:page",
+      "tag": "LTR fijo (Árabe)"
+    },
+    {
+      "id": "views",
+      "type": "frontend",
+      "label": "Vistas y Pantallas",
+      "sublabel": "Home, Populares, Favoritos, Detalle",
+      "tag": "Drawer + Búsqueda"
+    },
+    {
+      "id": "providers",
+      "type": "frontend",
+      "label": "Estado Riverpod",
+      "sublabel": "Settings, Movies, Dubbing, Favs"
+    },
+    {
+      "id": "domain",
+      "type": "backend",
+      "label": "Dominio y Repositorios",
+      "sublabel": "Entities + Datasources",
+      "tag": "Clean Architecture"
+    },
+    {
+      "id": "storage",
+      "type": "database",
+      "label": "SharedPreferences",
+      "sublabel": "Favoritos + Idioma + Tipo"
+    },
+    {
+      "id": "tmdb",
+      "type": "cloud",
+      "label": "TMDB API v3",
+      "sublabel": "Películas, Series, Ratings",
+      "tag": "Respaldo en-US"
+    },
+    {
+      "id": "dubbing",
+      "type": "cloud",
+      "label": "Doblaje Wiki & DubDB",
+      "sublabel": "Actores de voz por idioma"
+    },
+    {
+      "id": "youtube",
+      "type": "external",
+      "label": "YouTube Player",
+      "sublabel": "Tráileres integrados"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "App Flutter Cinemapedia (Clean Architecture)",
+      "wraps": ["router", "views", "providers", "domain", "storage"]
+    },
+    {
+      "kind": "security-group",
+      "label": "Servicios Externos y Multimedia",
+      "wraps": ["tmdb", "dubbing", "youtube"]
+    }
+  ],
+  "connections": [
+    {
+      "id": "user-to-router",
+      "from": "user",
+      "to": "router",
+      "label": "Abre app",
+      "variant": "emphasis"
+    },
+    {
+      "id": "router-to-views",
+      "from": "router",
+      "to": "views",
+      "label": "Despacha rutas",
+      "variant": "emphasis"
+    },
+    {
+      "id": "views-to-providers",
+      "from": "views",
+      "to": "providers",
+      "label": "ref.watch / read",
+      "variant": "emphasis"
+    },
+    {
+      "id": "providers-to-storage",
+      "from": "providers",
+      "to": "storage",
+      "label": "Persiste estado"
+    },
+    {
+      "id": "providers-to-domain",
+      "from": "providers",
+      "to": "domain",
+      "label": "Consulta casos"
+    },
+    {
+      "id": "domain-to-tmdb",
+      "from": "domain",
+      "to": "tmdb",
+      "label": "Dio HTTPS + API Key",
+      "variant": "emphasis"
+    },
+    {
+      "id": "domain-to-dubbing",
+      "from": "domain",
+      "to": "dubbing",
+      "label": "MediaWiki API",
+      "variant": "dashed"
+    },
+    {
+      "id": "views-to-youtube",
+      "from": "views",
+      "to": "youtube",
+      "label": "Reproduce tráiler",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "rose",
+      "title": "Presentación & Diseño (220772)",
+      "items": [
+        "Tema oscuro Obsidian (#0A0D14) con acento carmesí (#FF2E54) y dorado (#FBBF24)",
+        "Splash animado, carrusel con autoplay/flechas/puntos y masonry infinito",
+        "6 idiomas (ES, EN, FR, DE, ZH, AR) manteniendo LTR estricto en árabe"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "APIs, Respaldo y Doblajes",
+      "items": [
+        "TMDB v3 para Películas y Series, clasificación por país (B15, PG-13, FSK 12 o NR)",
+        "Respaldo automático en inglés (en-US) cuando falta sinopsis o tráiler",
+        "Doblaje Wiki (ES) y DubDB (EN/FR/DE/ZH/AR) con fotos enriquecidas en TMDB"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Persistencia Local",
+      "items": [
+        "SharedPreferences guarda favoritos separados para Películas y Series",
+        "Recuerda idioma y modo de contenido tras cerrar por completo la app"
+      ]
+    }
+  ]
+}

@@ -806,6 +806,29 @@
           </div>
         </div>
 
+        <!-- Práctica 6 -->
+        <div class="practice-card" id="card-p6" onclick="selectPractice(6)">
+          <div class="card-top">
+            <span class="badge-no">Práctica 06</span>
+            <span class="badge-status status-done">🟢 Concluida</span>
+          </div>
+          <div class="p-title">Cinemapedia (Películas, Series y Doblajes)</div>
+          <div class="p-desc">App de películas y series con TMDB API v3, reparto de doblaje real (Doblaje Wiki y DubDB), 6 idiomas con respaldo en inglés y árabe LTR, tráileres YouTube y favoritos persistentes.</div>
+          <div class="chip-row">
+            <span class="chip">Flutter 3.50.1</span>
+            <span class="chip">Dart 3.14.0</span>
+            <span class="chip purple">flutter_riverpod ^2.6.1</span>
+            <span class="chip purple">go_router ^18.1.5</span>
+            <span class="chip green">TMDB + Doblajes</span>
+            <span class="chip amber">6 Idiomas (LTR)</span>
+            <span class="chip" style="background: rgba(255, 46, 84, 0.15); color: #ff2e54; border-color: rgba(255, 46, 84, 0.35);">Appetize.io</span>
+          </div>
+          <div class="p-meta">
+            <span>⚡ Potenciador: 100 Firmas</span>
+            <span>🎬 20 Evidencias + Archify</span>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -1633,6 +1656,173 @@
       </div>
     </section>
 
+    <!-- Interactive Explorer Container for Práctica 06 -->
+    <section class="detail-container" id="detail-p6" style="display: none;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <span style="font-family: 'Fira Code', monospace; color: var(--cyan); font-weight:600; font-size: 0.85rem;">PRÁCTICA 06 — DETALLES Y EVIDENCIA (100 FIRMAS)</span>
+          <h2 style="font-size: 1.4rem; font-weight: 700; margin-top: 0.25rem;">Cinemapedia — Películas, Series, Doblajes y Multi-idioma</h2>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap;">
+          <a href="https://appetize.io/app/b_74eu6kqcxeaywnsltfglnnysce" target="_blank" style="background: #ff2e54; color: #fff; text-decoration: none; font-weight: 600; font-size: 0.85rem; padding: 0.4rem 0.9rem; border-radius: 8px; display: inline-flex; align-items: center; gap: 0.4rem; box-shadow: 0 4px 15px rgba(255, 46, 84, 0.4);">📱 Probar en Appetize.io ↗</a>
+          <a href="Practica06/README.md" style="color: var(--cyan); text-decoration: none; font-weight: 600; font-size: 0.85rem;">📄 Ver README del Proyecto ↗</a>
+        </div>
+      </div>
+
+      <div class="subnav-tabs">
+        <button class="subtab-btn active" data-tab="tab-p6-archify" onclick="switchSubtab(this)">🌐 Diagrama Archify</button>
+        <button class="subtab-btn" data-tab="tab-p6-evidence" onclick="switchSubtab(this)">📷 Evidencias de la app (20)</button>
+        <button class="subtab-btn" data-tab="tab-p6-tech" onclick="switchSubtab(this)">💻 Tecnologías</button>
+        <button class="subtab-btn" data-tab="tab-p6-files" onclick="switchSubtab(this)">📄 Visor de Código</button>
+        <button class="subtab-btn" data-tab="tab-p6-objectives" onclick="switchSubtab(this)">🎯 Objetivos y Conclusiones</button>
+      </div>
+
+      <!-- TAB 1: ARCHIFY DIAGRAM -->
+      <div class="subtab-content active" id="tab-p6-archify">
+        <p style="font-size: 0.875rem; color: var(--text-body); margin-bottom: 1rem;">
+          Diagrama interactivo <b>Archify</b> de <b>Cinemapedia</b> mostrando el flujo completo bajo Clean Architecture:
+          <code>SplashScreen</code> + <code>GoRouter</code>, vistas reactivas con <code>Riverpod</code>, persistencia en <code>SharedPreferences</code>,
+          consumo de <b>TMDB API v3</b> (con respaldo en inglés y clasificación por país), <b>Doblaje Wiki &amp; DubDB</b> y reproductor de <b>YouTube</b>.
+        </p>
+
+        <div class="arch-iframe-wrapper" style="height: 700px;">
+          <iframe class="diagram-frame" id="frame-p6-arch1" src="Practica06/Docs/Architecture/cinemapedia_architecture.html" title="Arquitectura de Cinemapedia (Práctica 06 · 220772)"></iframe>
+        </div>
+
+        <div class="evidence-grid" style="margin-top: 1.5rem;">
+          <div class="evidence-card">
+            <h4>🏛️ Arquitectura de Cinemapedia (Modo Oscuro)</h4>
+            <a href="Practica06/Docs/Architecture/cinemapedia_architecture.html" target="_blank">
+              <img src="Practica06/Docs/Architecture/cinemapedia_architecture.visual-check.2048x1320.dark.png" alt="Arquitectura de Cinemapedia (Oscuro)">
+            </a>
+            <p>Clean Architecture, Riverpod, TMDB v3, Doblaje Wiki/DubDB, YouTube Player y SharedPreferences. (Clic para abrir interactivo)</p>
+          </div>
+          <div class="evidence-card">
+            <h4>🏛️ Arquitectura de Cinemapedia (Modo Claro)</h4>
+            <a href="Practica06/Docs/Architecture/cinemapedia_architecture.html" target="_blank">
+              <img src="Practica06/Docs/Architecture/cinemapedia_architecture.visual-check.2048x1320.light.png" alt="Arquitectura de Cinemapedia (Claro)">
+            </a>
+            <p>Mismo diagrama interactivo de Cinemapedia en modo claro. (Clic para abrir interactivo)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: EVIDENCE SCREENSHOTS -->
+      <div class="subtab-content" id="tab-p6-evidence">
+        <h3 style="margin-top: 0;">🎬 Inicio, Icono Adaptativo y Navegación</h3>
+        <p style="font-size: 0.875rem; color: var(--text-body); margin-bottom: 1rem;">
+          Splash animado con matrícula <code>220772</code>, icono adaptativo centrado, indicador de carga inicial, carrusel con flechas y descripción, listas horizontales infinitas y Populares en cuadrícula Masonry.
+        </p>
+        <div class="evidence-grid">
+          <figure class="evidence-card"><img src="Practica06/evidencias/01_splash_screen.png" alt="Splash"/><figcaption>1. Splash animado — Matrícula 220772</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/02_icono_launcher.png" alt="Icono Launcher"/><figcaption>2. Icono adaptativo en launcher Android</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/03_icono_apertura_android.png" alt="Apertura Android"/><figcaption>3. Apertura nativa con icono Cinemapedia</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/04_carga_inicial.png" alt="Carga inicial"/><figcaption>4. Carga inicial — FullScreenLoader</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/05_inicio_peliculas_espanol.png" alt="Inicio Películas"/><figcaption>5. Inicio — Carrusel con flechas, sinopsis y listas</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/06_populares_masonry_frances.png" alt="Populares Masonry"/><figcaption>6. Populares — Cuadrícula Masonry (Francés)</figcaption></figure>
+        </div>
+
+        <h3 style="margin-top: 1.75rem;">🎭 Detalle, Reparto Original + Doblaje, Tráiler y Similares</h3>
+        <p style="font-size: 0.875rem; color: var(--text-body); margin-bottom: 1rem;">
+          Información completa con clasificación por país (<code>B · MX</code>), actores originales (TMDB), reparto de doblaje real (Doblaje Wiki / DubDB), tráiler de YouTube integrado y títulos similares.
+        </p>
+        <div class="evidence-grid">
+          <figure class="evidence-card"><img src="Practica06/evidencias/07_detalle_pelicula_clasificacion.png" alt="Detalle y clasificación"/><figcaption>7. Detalle — Sinopsis, fecha, clasificación B · MX y géneros</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/08_reparto_original_y_doblaje.png" alt="Reparto y doblaje"/><figcaption>8. Reparto original (EN) + Reparto de doblaje (ES)</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/09_trailer_youtube_y_similares.png" alt="Tráiler y similares"/><figcaption>9. Tráiler YouTube integrado + Películas similares</figcaption></figure>
+        </div>
+
+        <h3 style="margin-top: 1.75rem;">🔍 Búsqueda en Tiempo Real y Favoritos Persistentes</h3>
+        <div class="evidence-grid">
+          <figure class="evidence-card"><img src="Practica06/evidencias/10_busqueda_tiempo_real.png" alt="Búsqueda"/><figcaption>10. Búsqueda en tiempo real con sugerencias</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/11_favoritos_peliculas_vacio.png" alt="Favoritos vacío"/><figcaption>11. Favoritos vacío con botón "Empieza a buscar"</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/12_favoritos_peliculas_guardadas.png" alt="Favoritos guardados"/><figcaption>12. Favoritos guardados persistentes (Películas)</figcaption></figure>
+        </div>
+
+        <h3 style="margin-top: 1.75rem;">🌐 Menú Lateral, 6 Idiomas (Árabe LTR) y Modo Series</h3>
+        <div class="evidence-grid">
+          <figure class="evidence-card"><img src="Practica06/evidencias/13_drawer_configuracion_espanol.png" alt="Drawer Español"/><figcaption>13. Drawer de Configuración — Español y Matrícula 220772</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/14_drawer_idioma_aleman.png" alt="Drawer Alemán"/><figcaption>14. Cambio de idioma a Deutsch (Alemán)</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/15_drawer_idioma_arabe_ltr.png" alt="Árabe LTR"/><figcaption>15. Idioma Árabe manteniendo pantalla LTR sin volteo</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/16_drawer_contenido_series.png" alt="Modo Series"/><figcaption>16. Configuración — Cambio de Contenido a Series</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/17_inicio_series.png" alt="Inicio Series"/><figcaption>17. Inicio en modo Series (En emisión / Al aire hoy)</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/18_detalle_serie_clasificacion.png" alt="Detalle Serie"/><figcaption>18. Detalle de Serie con primera emisión y clasificación</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/19_favoritos_series_vacio.png" alt="Favoritos Series vacío"/><figcaption>19. Favoritos vacío independiente para Series</figcaption></figure>
+          <figure class="evidence-card"><img src="Practica06/evidencias/20_favoritos_series_guardadas.png" alt="Favoritos Series"/><figcaption>20. Favoritos guardados en modo Series</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- TAB 3: TECHNOLOGIES -->
+      <div class="subtab-content" id="tab-p6-tech">
+        <p style="font-size: 0.875rem; color: var(--text-body); margin-bottom: 1.5rem;">
+          Stack tecnológico empleado en <code>Practica06/cinemapedia</code> según <code>pubspec.yaml</code>.
+        </p>
+        <div class="tech-group">
+          <h3 class="block-title cyan">📱 Framework, Estado y Navegación</h3>
+          <div class="tech-grid">
+            <div class="tech-card"><div class="tech-top"><span class="tech-name">Flutter &amp; Dart</span><span class="tech-ver">3.50.1 / 3.14.0</span></div><p class="tech-desc">Interfaz Material 3 oscura (Obsidian #0A0D14 + Carmesí #FF2E54), LTR estricto en árabe y compilación Android release.</p></div>
+            <div class="tech-card purple"><div class="tech-top"><span class="tech-name">flutter_riverpod</span><span class="tech-ver">^2.6.1</span></div><p class="tech-desc">Proveedores reactivos vinculados a idioma y tipo de contenido (Películas / Series), detalle, búsqueda, favoritos y doblaje.</p></div>
+            <div class="tech-card purple"><div class="tech-top"><span class="tech-name">go_router</span><span class="tech-ver">^18.1.5</span></div><p class="tech-desc">Rutas declarativas (/splash, /home/:page, movie/:id?type=...) con transición automática desde SplashScreen.</p></div>
+          </div>
+        </div>
+        <div class="tech-group">
+          <h3 class="block-title purple">🌐 APIs, Multimedia y Persistencia</h3>
+          <div class="tech-grid">
+            <div class="tech-card green"><div class="tech-top"><span class="tech-name">TMDB + Dio</span><span class="tech-ver">^5.7.0</span></div><p class="tech-desc">Consumo de películas, series, créditos, videos, similares, release_dates/content_ratings y respaldo en inglés (en-US).</p></div>
+            <div class="tech-card amber"><div class="tech-top"><span class="tech-name">Doblaje Wiki &amp; DubDB</span><span class="tech-ver">MediaWiki API</span></div><p class="tech-desc">Extracción real de actores de doblaje por idioma (ES, EN, FR, DE, ZH, AR) enriquecidos con retratos desde TMDB.</p></div>
+            <div class="tech-card"><div class="tech-top"><span class="tech-name">YouTube + Storage</span><span class="tech-ver">11.0.0 / 2.5.3</span></div><p class="tech-desc">youtube_player_flutter 11 para tráileres y shared_preferences para persistir favoritos, idioma y contenido tras reiniciar.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: FILE CODE EXPLORER -->
+      <div class="subtab-content" id="tab-p6-files">
+        <p style="font-size: 0.85rem; color: var(--text-body); margin-bottom: 1rem;">
+          Haz clic en cualquier archivo clave de <code>Practica06/cinemapedia</code> para inspeccionar su implementación:
+        </p>
+        <div class="file-explorer">
+          <div class="file-tree">
+            <div class="file-tree-item active" data-file="p6main" onclick="showFileCode(this)">📄 main.dart</div>
+            <div class="file-tree-item" data-file="p6settings" onclick="showFileCode(this)">📄 settings_provider.dart</div>
+            <div class="file-tree-item" data-file="p6moviedb" onclick="showFileCode(this)">📄 moviedb_datasource.dart</div>
+            <div class="file-tree-item" data-file="p6dubbing" onclick="showFileCode(this)">📄 dubbing_datasource.dart</div>
+            <div class="file-tree-item" data-file="p6detail" onclick="showFileCode(this)">📄 movie_screen.dart</div>
+          </div>
+          <div class="code-viewer">Selecciona un archivo...</div>
+        </div>
+      </div>
+
+      <!-- TAB 5: OBJECTIVES & CONCLUSIONS -->
+      <div class="subtab-content" id="tab-p6-objectives">
+        <div class="block">
+          <h3 class="block-title cyan">🎯 Objetivo de la Práctica</h3>
+          <p class="block-text">
+            Construir una aplicación móvil completa en Flutter conectada a The Movie Database (TMDB) bajo Clean Architecture, integrando navegación declarativa, scroll infinito en carruseles y cuadrícula masonry, reproducción de tráileres de YouTube, búsqueda en tiempo real, persistencia local de favoritos y preferencias, soporte multi-idioma con respaldo en inglés, modo Películas/Series y reparto de doblaje real por idioma.
+          </p>
+        </div>
+
+        <div class="block">
+          <h3 class="block-title purple">🧠 Aprendizajes Clave</h3>
+          <div class="learn-list">
+            <div class="learn-item"><span class="learn-num">1</span><div><b>Arquitectura reactiva multi-idioma:</b> conectar <code>movieRepositoryProvider</code> y <code>actorsRepositoryProvider</code> a <code>settingsProvider</code> hace que cambiar idioma o entre Películas y Series refresque toda la app automáticamente.</div></div>
+            <div class="learn-item"><span class="learn-num">2</span><div><b>Respaldo en inglés y control de dirección LTR:</b> consultar <code>en-US</code> solo cuando falta sinopsis/tráiler y envolver <code>MaterialApp.router</code> con <code>Directionality(textDirection: TextDirection.ltr)</code> garantiza lectura correcta en los 6 idiomas sin voltear la interfaz en árabe.</div></div>
+            <div class="learn-item"><span class="learn-num">3</span><div><b>Integración de doblajes reales:</b> combinar TMDB (créditos originales y fotos) con Doblaje Wiki y DubDB resuelve el reparto de voz localizado por idioma.</div></div>
+            <div class="learn-item"><span class="learn-num">4</span><div><b>Icono adaptativo y distribución:</b> respetar la zona segura en <code>app_icon_foreground.png</code> evita recortes en máscaras circulares, cuadradas o squircle tanto en celulares como en Appetize.io.</div></div>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3 class="block-title amber">📌 Conclusiones</h3>
+          <ul class="block-list">
+            <li>La separación en capas (<code>domain</code>, <code>infrastructure</code>, <code>presentation</code>, <code>config</code>) permitió extender la app de películas a series, 6 idiomas y doblajes sin romper las vistas existentes.</li>
+            <li>Las pruebas unitarias y de widgets (<code>8/8</code> aprobadas) validaron la persistencia, el respaldo en inglés, las clasificaciones por país, el LTR en árabe y la apertura del menú lateral.</li>
+            <li>La publicación en <b>Appetize.io</b> y la documentación con <b>Archify</b> en GitHub Pages completan el ciclo completo de desarrollo, evidencia y entrega.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
 </main>
 
   <footer>
@@ -1659,7 +1849,7 @@
     }
 
     // Practice Switcher: cada práctica tiene su propio detail-container
-    const practiceDetail = { 1: 'detail-p1', 2: 'detail-p2', 3: 'detail-p3', 4: 'detail-p4', 5: 'detail-p5' };
+    const practiceDetail = { 1: 'detail-p1', 2: 'detail-p2', 3: 'detail-p3', 4: 'detail-p4', 5: 'detail-p5', 6: 'detail-p6' };
 
     function selectPractice(n) {
       document.querySelectorAll('.practice-card').forEach(c => c.classList.remove('active'));
@@ -2229,7 +2419,130 @@ Future<void> onRefresh() async {
   addFiveImages();
 
   setState(() {});
-}`
+}`,
+
+      p6main: `// Practica06/cinemapedia/lib/main.dart
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: '.env');
+  final prefs = await SharedPreferences.getInstance();
+  await initializeDateFormatting();
+
+  runApp(
+    ProviderScope(
+      overrides: [
+        sharedPreferencesProvider.overrideWithValue(prefs),
+      ],
+      child: const MainApp(),
+    ),
+  );
+}
+
+class MainApp extends StatelessWidget {
+  const MainApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp.router(
+      routerConfig: appRouter,
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme().getTheme(),
+      builder: (context, child) {
+        // Mantiene la interfaz LTR incluso al seleccionar Árabe
+        return Directionality(
+          textDirection: TextDirection.ltr,
+          child: child ?? const SizedBox.shrink(),
+        );
+      },
+    );
+  }
+}`,
+
+      p6settings: `// Practica06/cinemapedia/lib/presentation/providers/settings/settings_provider.dart
+class SettingsNotifier extends StateNotifier<AppSettingsState> {
+  static const _languageKey = 'cinemapedia_language_v1';
+  static const _contentTypeKey = 'cinemapedia_content_type_v1';
+
+  final SharedPreferences prefs;
+
+  SettingsNotifier({required this.prefs})
+      : super(
+          AppSettingsState(
+            language: AppLanguage.fromCode(prefs.getString(_languageKey)),
+            contentType: MediaType.fromString(prefs.getString(_contentTypeKey)),
+          ),
+        );
+
+  Future<void> setLanguage(AppLanguage language) async {
+    if (state.language == language) return;
+    await prefs.setString(_languageKey, language.code);
+    state = state.copyWith(language: language);
+  }
+
+  Future<void> setContentType(MediaType contentType) async {
+    if (state.contentType == contentType) return;
+    await prefs.setString(_contentTypeKey, contentType.name);
+    state = state.copyWith(contentType: contentType);
+  }
+}`,
+
+      p6moviedb: `// Practica06/cinemapedia/lib/infrastructure/datasources/moviedb_datasource.dart
+@override
+Future<Movie> getMovieById(String id, {MediaType mediaType = MediaType.movie}) async {
+  final isTv = mediaType == MediaType.tv;
+  final path = isTv ? '/tv/$id' : '/movie/$id';
+  final append = isTv ? 'content_ratings' : 'release_dates';
+
+  final response = await dio.get(path, queryParameters: {'append_to_response': append});
+  final data = response.data as Map<String, dynamic>;
+
+  var item = isTv
+      ? MovieMapper.tvDetailsToEntity(TvDetails.fromJson(data), certification: _extractTvCertification(data))
+      : MovieMapper.movieDetailsToEntity(MovieDetails.fromJson(data), certification: _extractMovieCertification(data));
+
+  if (item.overview.trim().isEmpty && language != AppLanguage.en) {
+    final fallback = await dio.get(path, queryParameters: {'language': AppLanguage.en.tmdbCode});
+    final enOverview = (fallback.data['overview'] ?? '').toString().trim();
+    if (enOverview.isNotEmpty) item = item.copyWith(overview: enOverview);
+  }
+  return item;
+}`,
+
+      p6dubbing: `// Practica06/cinemapedia/lib/infrastructure/datasources/dubbing_datasource.dart
+Future<List<DubbingActor>> getDubbingCast({
+  required Movie movie,
+  required AppLanguage targetLanguage,
+}) async {
+  if (movie.originalLanguage.toLowerCase() == targetLanguage.code.toLowerCase()) {
+    return [];
+  }
+  List<DubbingActor> actors = [];
+  if (targetLanguage == AppLanguage.es) {
+    actors = await _fetchFromDoblajeFandom(movie);
+  }
+  if (actors.isEmpty) {
+    actors = await _fetchFromDubDbFandom(movie, targetLanguage);
+  }
+  if (actors.isEmpty) return [];
+  return _enrichPhotosFromTmdb(actors);
+}`,
+
+      p6detail: `// Practica06/cinemapedia/lib/presentation/screens/movies/movie_screen.dart
+Column(
+  crossAxisAlignment: CrossAxisAlignment.start,
+  children: [
+    _TitleAndOverview(movie: movie, size: size, textStyles: textStyles),
+    _Genres(movie: movie),
+    ActorsByMovie(
+      movieId: movie.id.toString(),
+      mediaType: movie.mediaType,
+      originalLanguage: movie.originalLanguage,
+    ),
+    DubbingActorsByMovie(movie: movie),
+    VideosFromMovie(movieId: movie.id, mediaType: movie.mediaType),
+    SimilarMovies(movieId: movie.id, mediaType: movie.mediaType),
+  ],
+)`
 
     };
 
@@ -2241,9 +2554,9 @@ Future<void> onRefresh() async {
       scope.querySelector('.code-viewer').innerText = codeFiles[item.dataset.file] || '// Archivo no cargado';
     }
 
-    // Initialize: cargar el primer archivo de cada visor y mostrar Práctica 05
+    // Initialize: cargar el primer archivo de cada visor y mostrar Práctica 06
     document.querySelectorAll('.file-explorer .file-tree-item.active').forEach(item => item.click());
-    selectPractice(5);
+    selectPractice(6);
   </script>
 </body>
 </html>
