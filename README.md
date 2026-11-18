@@ -12,6 +12,7 @@
   [![Portafolio GitHub Pages](https://img.shields.io/badge/🌐%20Portafolio%20en%20Vivo-GitHub%20Pages-06b6d4?style=for-the-badge&logo=github)](https://jesuuusart.github.io/Practicas_DMI_220772/)
   [![Appetize TokTik](https://img.shields.io/badge/📱%20Probar%20TokTik-Appetize.io-FF4081?style=for-the-badge&logo=android)](https://appetize.io/app/b_akk4ouahozbruc6pqrlrr3aaqy)
   [![Appetize Widgets App](https://img.shields.io/badge/📱%20Probar%20Widgets%20App-Appetize.io-10B981?style=for-the-badge&logo=flutter)](https://appetize.io/app/b_bwtrb7oou2e5asilzdeknfzwi4)
+  [![Appetize Cinemapedia](https://img.shields.io/badge/🎬%20Probar%20Cinemapedia-Appetize.io-FF2E54?style=for-the-badge&logo=flutter)](https://appetize.io/app/b_74eu6kqcxeaywnsltfglnnysce)
 
   🔗 **[https://jesuuusart.github.io/Practicas_DMI_220772/](https://jesuuusart.github.io/Practicas_DMI_220772/)**  
   📘 **[Manual de Instalación y Configuración del Entorno de Desarrollo](Manual/MANUAL_MOVIL_INTEGRAL_220772.pdf)**
@@ -29,7 +30,8 @@
 | 4. | [TokTik](/Practica04/toktik) | App de videos estilo TikTok con scroll vertical, Clean Architecture, 4 temas por temporada, 3 DataSources remotos e iconos personalizados | 30 | 🟢 Concluida |
 | 4.1 | [Publicación de TokTik en Appetize.io](https://appetize.io/app/b_akk4ouahozbruc6pqrlrr3aaqy) | Compilación release y validación de ejecución virtual de TokTik en la nube vía Appetize | 10 | 🟢 Concluida |
 | 5. | [Widgets App](/Practica05/widgets_app) | Catálogo de componentes visuales e interactivos de Material Design 3 con GoRouter, Riverpod, AnimateDo, 2 diagramas Archify y demo en [Appetize.io](https://appetize.io/app/b_bwtrb7oou2e5asilzdeknfzwi4) | 40 | 🟢 Concluida |
-| 6. | [Manual de Instalación y Configuración del Entorno de Desarrollo](Manual/MANUAL_MOVIL_INTEGRAL_220772.pdf) | Guía de instalación y configuración del entorno de desarrollo móvil | — | 🟢 Concluida |
+| 6. | [Cinemapedia](/Practica06/README.md) | App de películas y series con TMDB v3, doblajes reales por idioma (Doblaje Wiki/DubDB), 6 idiomas (LTR fijo en árabe), tráiler YouTube, clasificación por país, favoritos persistentes, diagrama Archify y demo en [Appetize.io](https://appetize.io/app/b_74eu6kqcxeaywnsltfglnnysce) | 100 | 🟢 Concluida |
+| — | [Manual de Instalación y Configuración del Entorno de Desarrollo](Manual/MANUAL_MOVIL_INTEGRAL_220772.pdf) | Guía de instalación y configuración del entorno de desarrollo móvil | — | 🟢 Concluida |
 
 ---
 
@@ -39,6 +41,7 @@
 - **[💬 yes_no_app](Practica03/yes_no_app/)** — Yes No Maybe App en Flutter ([📄 Documentación completa](Practica03/yes_no_app/README.md))
 - **[🎬 toktik](Practica04/toktik/)** — App de videos estilo TikTok en Flutter ([📖 Documentación completa](Practica04/toktik/README.md) | [📱 Appetize.io](https://appetize.io/app/b_akk4ouahozbruc6pqrlrr3aaqy))
 - **[🧩 widgets_app](Practica05/widgets_app/)** — Catálogo de Material 3 con GoRouter y Riverpod ([📄 Documentación completa](Practica05/widgets_app/README.md) | [📱 Appetize.io](https://appetize.io/app/b_bwtrb7oou2e5asilzdeknfzwi4))
+- **[🎥 cinemapedia](Practica06/cinemapedia/)** — App de Películas y Series con TMDB, Doblajes y 6 Idiomas ([📄 Documentación completa](Practica06/README.md) | [📱 Appetize.io](https://appetize.io/app/b_74eu6kqcxeaywnsltfglnnysce))
 
 <details>
   <summary><b>📱 Hello World App — Diagrama Archify (Haz clic para desplegar)</b></summary>
@@ -88,7 +91,7 @@
   | [![Diagrama 1](Practica04/toktik/Docs/Architecture/toktik_architecture.visual-check.2048x1320.dark.png)](https://jesuuusart.github.io/Practicas_DMI_220772/Practica04/toktik/Docs/Architecture/toktik_architecture.html) | [![Diagrama 2](Practica04/toktik/Docs/Architecture/toktik_clean_architecture.visual-check.2048x1320.dark.png)](https://jesuuusart.github.io/Practicas_DMI_220772/Practica04/toktik/Docs/Architecture/toktik_clean_architecture.html) |
 </details>
 
-<details open>
+<details>
   <summary><b>🧩 Práctica 05: Widgets App — 2 Diagramas Archify, Evidencias y Appetize.io (Haz clic para desplegar)</b></summary>
   <br />
 
@@ -110,4 +113,25 @@
   | Catálogo Principal | Menú Lateral | Botones M3 | Tarjetas | Tema Oscuro |
   |:---:|:---:|:---:|:---:|:---:|
   | <img src="Practica05/widgets_app/assets/pruebas/homeScreen.png" width="150" /> | <img src="Practica05/widgets_app/assets/pruebas/sideMenu.png" width="150" /> | <img src="Practica05/widgets_app/assets/pruebas/buttonsScreen.png" width="150" /> | <img src="Practica05/widgets_app/assets/pruebas/cardsScreen.png" width="150" /> | <img src="Practica05/widgets_app/assets/pruebas/themeChanderScreenDark.png" width="150" /> |
+</details>
+
+<details open>
+  <summary><b>🎥 Práctica 06: Cinemapedia — Diagrama Archify, 20 Evidencias y Appetize.io (Haz clic para desplegar)</b></summary>
+  <br />
+
+  #### 🔗 Enlaces Directos:
+  - 📱 [**Probar Cinemapedia en Vivo en Appetize.io**](https://appetize.io/app/b_74eu6kqcxeaywnsltfglnnysce)
+  - 🏛️ [Diagrama de Arquitectura Interactivo (GitHub Pages)](https://jesuuusart.github.io/Practicas_DMI_220772/Practica06/Docs/Architecture/cinemapedia_architecture.html)
+  - 📖 [Documentación Completa de Cinemapedia (README Práctica 06)](Practica06/README.md)
+  - 🌐 [Sitio Web Portafolio GitHub Pages](https://jesuuusart.github.io/Practicas_DMI_220772/)
+
+  #### 🖼️ Previsualización del Diagrama de Arquitectura (Haz clic en las imágenes para abrir en GitHub Pages):
+  | Modo Oscuro (Dark) | Modo Claro (Light) |
+  |---|---|
+  | [![Arquitectura Oscuro](Practica06/Docs/Architecture/cinemapedia_architecture.visual-check.2048x1320.dark.png)](https://jesuuusart.github.io/Practicas_DMI_220772/Practica06/Docs/Architecture/cinemapedia_architecture.html) | [![Arquitectura Claro](Practica06/Docs/Architecture/cinemapedia_architecture.visual-check.2048x1320.light.png)](https://jesuuusart.github.io/Practicas_DMI_220772/Practica06/Docs/Architecture/cinemapedia_architecture.html) |
+
+  #### 📸 Vista Rápida de Evidencias de Ejecución (20 capturas en `Practica06/evidencias/`):
+  | Splash (`220772`) | Inicio Películas | Detalle y Clasificación | Reparto + Doblaje | Árabe LTR | Modo Series |
+  |:---:|:---:|:---:|:---:|:---:|:---:|
+  | <img src="Practica06/evidencias/01_splash_screen.png" width="135" /> | <img src="Practica06/evidencias/05_inicio_peliculas_espanol.png" width="135" /> | <img src="Practica06/evidencias/07_detalle_pelicula_clasificacion.png" width="135" /> | <img src="Practica06/evidencias/08_reparto_original_y_doblaje.png" width="135" /> | <img src="Practica06/evidencias/15_drawer_idioma_arabe_ltr.png" width="135" /> | <img src="Practica06/evidencias/17_inicio_series.png" width="135" /> |
 </details>
